@@ -1,0 +1,5 @@
+{
+  "textRecognizer": {
+    "recognizeText": "Esegue il riconoscimento del testo da un'immagine specificata tramite percorso o buffer."
+  }
+}

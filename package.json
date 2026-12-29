@@ -1,0 +1,22 @@
+{
+  "name": "@ares/data-ocr",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OCR library for aReS using tesseract.js",
+  "main": "src/index.js",
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-vm-modules $(yarn bin jest)"
+  },
+  "dependencies": {
+    "tesseract.js": "^5.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
